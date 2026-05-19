@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+ENV/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Debug / runner artifacts deste projeto
+_run_log.txt
+_run_ckpt.pkl
+_run_notebook.py
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Artefatos pesados de modelo (caches OK ficam — são pequenos)
+*.pt
+*.pth
+*.h5
+*.pkl
+
+# Material de referência do artigo original (QuantInsti) — não redistribuir
+LSTM-Networks-Can-They-Predict-Equity-Index-Prices---Files/
+
+# Claude session
+.claude/
